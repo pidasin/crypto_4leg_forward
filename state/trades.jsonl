@@ -2959,3 +2959,6 @@
 {"ts": "2026-12-12T08:24:52.207106+00:00", "leg": "premium", "coin": "BTC", "side": "BUY", "delta": 0.048656, "old": 0.264278, "new": 0.312935, "price": 47536.67, "notional_usd": 121.64, "fee_maker_usd": 0.0243, "mode": "paper"}
 {"ts": "2026-12-12T08:24:52.207106+00:00", "leg": "premium", "coin": "ETH", "side": "BUY", "delta": 0.070172, "old": 0.239732, "new": 0.309904, "price": 1462.48, "notional_usd": 175.43, "fee_maker_usd": 0.0351, "mode": "paper"}
 {"ts": "2026-12-12T08:24:52.207286+00:00", "leg": "dvol", "coin": "BTC", "side": "SELL", "delta": -0.175602, "old": 0.454048, "new": 0.278445, "price": 47536.67, "notional_usd": 439.01, "fee_maker_usd": 0.0878, "mode": "paper"}
+{"ts": "2026-12-13T00:30:07.758209+00:00", "leg": "premium", "coin": "BTC", "side": "BUY", "delta": 0.124989, "old": 0.312935, "new": 0.437923, "price": 47726.05, "notional_usd": 312.47, "fee_maker_usd": 0.0625, "mode": "paper"}
+{"ts": "2026-12-13T00:30:07.758209+00:00", "leg": "premium", "coin": "ETH", "side": "BUY", "delta": 0.106912, "old": 0.309904, "new": 0.416817, "price": 1462.89, "notional_usd": 267.28, "fee_maker_usd": 0.0535, "mode": "paper"}
+{"ts": "2026-12-13T00:30:07.758382+00:00", "leg": "dvol", "coin": "BTC", "side": "BUY", "delta": 0.006592, "old": 0.278445, "new": 0.285037, "price": 47726.05, "notional_usd": 16.48, "fee_maker_usd": 0.0033, "mode": "paper"}
