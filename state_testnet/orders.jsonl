@@ -2071,3 +2071,5 @@
 {"ts": "2026-12-22T23:56:51.190526+00:00", "coin": "SOL", "side": "BUY", "qty": 0.34, "ref_px": 60.54, "target_frac": -0.03125, "http": 200, "orderId": 4269948068, "cid": "f4lsol7983814417", "recovered": 0, "err": null}
 {"ts": "2026-12-22T23:56:51.190526+00:00", "coin": "XLM", "side": "BUY", "qty": 101.0, "ref_px": 0.11554, "target_frac": -0.03125, "http": 200, "orderId": 757035682, "cid": "f4lxlm7983814669", "recovered": 0, "err": null}
 {"ts": "2026-12-23T06:29:36.386864+00:00", "coin": "ETH", "side": "SELL", "qty": 0.069, "ref_px": 1525.02, "target_frac": -0.063504, "http": 200, "orderId": 16906206396, "cid": "f4leth8007378173", "recovered": 0, "err": null}
+{"ts": "2026-12-23T14:16:46.909247+00:00", "coin": "ADA", "side": "SELL", "qty": 101.0, "ref_px": 0.1251, "target_frac": -0.03125, "http": 200, "orderId": 1357557905, "cid": "f4lada8035409367", "recovered": 0, "err": null}
+{"ts": "2026-12-23T14:16:46.909247+00:00", "coin": "DOGE", "side": "SELL", "qty": 245.0, "ref_px": 0.04906, "target_frac": -0.03125, "http": 200, "orderId": 2426531901, "cid": "f4ldog8035409507", "recovered": 0, "err": null}
