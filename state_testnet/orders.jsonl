@@ -2075,3 +2075,4 @@
 {"ts": "2026-12-23T14:16:46.909247+00:00", "coin": "DOGE", "side": "SELL", "qty": 245.0, "ref_px": 0.04906, "target_frac": -0.03125, "http": 200, "orderId": 2426531901, "cid": "f4ldog8035409507", "recovered": 0, "err": null}
 {"ts": "2026-12-23T20:09:41.808087+00:00", "coin": "BTC", "side": "SELL", "qty": 0.0116, "ref_px": 47113.2, "target_frac": -0.09491, "http": 200, "orderId": 28746137033, "cid": "f4lbtc8056584228", "recovered": 0, "err": null}
 {"ts": "2026-12-23T20:09:41.808087+00:00", "coin": "ETH", "side": "SELL", "qty": 0.085, "ref_px": 1517.33, "target_frac": -0.076077, "http": 200, "orderId": 16906747134, "cid": "f4leth8056584398", "recovered": 0, "err": null}
+{"ts": "2026-12-24T07:50:13.315988+00:00", "coin": "ETH", "side": "SELL", "qty": 0.021, "ref_px": 1551.25, "target_frac": -0.081015, "http": 200, "orderId": 16907170524, "cid": "f4leth8098615432", "recovered": 0, "err": null}
