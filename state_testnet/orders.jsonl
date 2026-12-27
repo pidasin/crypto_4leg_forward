@@ -2103,3 +2103,4 @@
 {"ts": "2026-12-26T20:23:28.525651+00:00", "coin": "ETH", "side": "SELL", "qty": 0.048, "ref_px": 1576.37, "target_frac": -0.016488, "http": 200, "orderId": 16909826512, "cid": "f4leth8316611091", "recovered": 0, "err": null}
 {"ts": "2026-12-26T23:59:08.200822+00:00", "coin": "BTC", "side": "SELL", "qty": 0.0015, "ref_px": 49290.0, "target_frac": -0.070171, "http": 200, "orderId": 28753144461, "cid": "f4lbtc8329550096", "recovered": 0, "err": null}
 {"ts": "2026-12-26T23:59:08.200822+00:00", "coin": "ETH", "side": "SELL", "qty": 0.024, "ref_px": 1576.74, "target_frac": -0.02026, "http": 200, "orderId": 16910082126, "cid": "f4leth8329550298", "recovered": 0, "err": null}
+{"ts": "2026-12-27T06:28:06.010955+00:00", "coin": "ETH", "side": "SELL", "qty": 0.027, "ref_px": 1578.1, "target_frac": -0.024544, "http": 200, "orderId": 16910371285, "cid": "f4leth8352888101", "recovered": 0, "err": null}
