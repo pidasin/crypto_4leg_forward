@@ -1,132 +1,132 @@
 {
  "premium": {
-  "ts": "2026-12-30T02:11:20.161933+00:00",
+  "ts": "2026-12-30T09:50:40.176706+00:00",
   "ok": true,
   "diag": {
    "BTC": {
-    "prem_bp": -10.62,
-    "prem_std": 4.18,
-    "z": -0.31,
-    "pos": -0.0774,
+    "prem_bp": -9.13,
+    "prem_std": 4.16,
+    "z": -0.176,
+    "pos": -0.0439,
     "bars": 799
    },
    "ETH": {
-    "prem_bp": -11.42,
-    "prem_std": 3.64,
-    "z": -0.527,
-    "pos": -0.1318,
+    "prem_bp": -10.42,
+    "prem_std": 3.63,
+    "z": -0.45,
+    "pos": -0.1125,
     "bars": 799
    }
   }
  },
  "dvol": {
-  "ts": "2026-12-30T02:11:20.161933+00:00",
+  "ts": "2026-12-30T09:50:40.176706+00:00",
   "ok": true,
   "diag": {
-   "dvol": 60.01,
-   "z": -0.752,
-   "pos": -0.3761,
+   "dvol": 58.95,
+   "z": -0.852,
+   "pos": -0.4262,
    "bars": 801,
    "degraded": false
   }
  },
  "datafeed": {
   "binance_BTCUSDT_1h": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "binance_BTCUSDT_1h",
    "ok": true,
-   "latest": "2026-12-30 07:00:00",
-   "age_hours": 0.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
   "coinbase_BTC-USD": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "coinbase_BTC-USD",
    "ok": true,
-   "latest": "2026-12-30 00:00:00",
-   "age_hours": 7.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
-   "daily": true
+   "daily": false
   },
   "binance_ETHUSDT_1h": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "binance_ETHUSDT_1h",
    "ok": true,
-   "latest": "2026-12-30 07:00:00",
-   "age_hours": 0.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
   "coinbase_ETH-USD": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "coinbase_ETH-USD",
    "ok": true,
-   "latest": "2026-12-30 00:00:00",
-   "age_hours": 7.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
-   "daily": true
+   "daily": false
   },
   "deribit_dvol": {
-   "ts": "2026-12-30T02:11:20.161933+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "deribit_dvol",
    "ok": true,
-   "latest": "2026-12-30 02:00:00",
-   "age_hours": 0.19,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
   "binance_ADAUSDT_1h": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "binance_ADAUSDT_1h",
    "ok": true,
-   "latest": "2026-12-30 07:00:00",
-   "age_hours": 0.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
   "binance_DOGEUSDT_1h": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "binance_DOGEUSDT_1h",
    "ok": true,
-   "latest": "2026-12-30 07:00:00",
-   "age_hours": 0.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
   "binance_LINKUSDT_1h": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "binance_LINKUSDT_1h",
    "ok": true,
-   "latest": "2026-12-30 07:00:00",
-   "age_hours": 0.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
   "binance_LTCUSDT_1h": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "binance_LTCUSDT_1h",
    "ok": true,
-   "latest": "2026-12-30 07:00:00",
-   "age_hours": 0.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
   "binance_SOLUSDT_1h": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "binance_SOLUSDT_1h",
    "ok": true,
-   "latest": "2026-12-30 07:00:00",
-   "age_hours": 0.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
   "binance_XLMUSDT_1h": {
-   "ts": "2026-12-30T07:05:25.890703+00:00",
+   "ts": "2026-12-30T09:50:40.176706+00:00",
    "source": "binance_XLMUSDT_1h",
    "ok": true,
-   "latest": "2026-12-30 07:00:00",
-   "age_hours": 0.09,
+   "latest": "2026-12-30 09:00:00",
+   "age_hours": 0.84,
    "note": "",
    "daily": false
   },
